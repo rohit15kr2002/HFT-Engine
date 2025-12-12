@@ -1,0 +1,10 @@
+^E:\BRAVE DOWNLOADS\HFT_TRADING\BUILD\CMAKEFILES\80379FA6B1EA4051E1F5D68CABFF0932\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" "-SE:/Brave Downloads/HFT_TRADING" "-BE:/Brave Downloads/HFT_TRADING/build" --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file "E:/Brave Downloads/HFT_TRADING/build/TradingPipeline.sln"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
